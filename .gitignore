@@ -1,0 +1,44 @@
+# ── Credentials (NEVER commit) ──
+*.json
+!package.json
+!tsconfig.json
+credentials/
+secrets/
+.gcp/
+
+# ── Environment ──
+.env
+.env.local
+.env.production
+
+# ── Terraform ──
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/*.tfplan
+terraform/.terraform.lock.hcl
+terraform/terraform.tfvars
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# ── Docker ──
+.docker/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store

@@ -1,0 +1,15 @@
+# ============================================================
+# Dependencies — Migration Kafka -> Pub/Sub (Production)
+# ============================================================
+
+# Kafka client (wraps librdkafka — production-grade)
+confluent-kafka==2.6.1
+
+# Google Cloud Pub/Sub
+google-cloud-pubsub==2.27.1
+
+# Google Cloud Monitoring (custom metrics)
+google-cloud-monitoring==2.24.0
+
+# Google Auth
+google-auth==2.37.0
